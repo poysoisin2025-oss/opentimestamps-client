@@ -1,3 +1,4 @@
+
 #!/bin/sh
 
 # Wrapper for the ots-git-gpg-wrapper
