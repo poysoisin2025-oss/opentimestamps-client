@@ -7,3 +7,4 @@
 # line options; see the doc/git-integration.md
 
 ots-git-gpg-wrapper --gpg-program "`which gpg`" -- "$@"
+
