@@ -10,6 +10,7 @@ files within a Git repository.
 
 * Python3
 
+
 While OpenTimestamps can *create* timestamps without a local Bitcoin node, to
 *verify* timestamps you need a local Bitcoin Core node (a pruned node is fine).
 
